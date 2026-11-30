@@ -1,2 +1,7 @@
 Relato do projeto
-Neste projeto, utilizei const para guardar dados fixos (como o nome do evento, o preço base, a lista e as funções) e let para o contador ingressosVendidos, já que o valor muda a cada venda registrada; evitei o var para manter o escopo seguro e previsível. Os objetos literais com propriedades abreviadas estruturaram cada comprador de forma limpa, as arrow functions deixaram o cálculo do desconto e o .filter() mais enxutos, e as template strings facilitaram a formatação visual dos ingressos no terminal. Entre todos esses recursos, as arrow functions foram as mais úteis por tornarem a lógica de cálculo e a manipulação da lista muito mais curtas, legíveis e diretas.
+Neste projeto, utilizei const para guardar dados fixos (como o nome do evento, o preço base, a lista e as funções) 
+e let para o contador ingressosVendidos, já que o valor muda a cada venda registrada; evitei o var para manter 
+o escopo seguro e previsível. Os objetos literais com propriedades abreviadas estruturaram cada comprador de forma
+limpa, as arrow functions deixaram o cálculo do desconto e o .filter() mais enxutos, e as template strings facilitaram 
+a formatação visual dos ingressos no terminal. Entre todos esses recursos, as arrow functions foram as mais úteis por 
+tornarem a lógica de cálculo e a manipulação da lista muito mais curtas, legíveis e diretas.
